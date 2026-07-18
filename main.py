@@ -6,6 +6,7 @@ from etudiant import (
     modifier_etudiant,
     sauvegarder_etudiants,
     supprimer_etudiant,
+    trouver_etudiant,
 )
 
 
@@ -35,7 +36,8 @@ def main():
         print("3. Modifier un étudiant")
         print("4. Supprimer un étudiant")
         print("5. Voir les statistiques")
-        print("6. Quitter")
+        print("6. Rechercher un étudiant par matricule")
+        print("7. Quitter")
 
         choix = input("Choisissez une option : ")
 
@@ -82,12 +84,20 @@ def main():
             afficher_statistiques(etudiants)
 
         elif choix == "6":
+            matricule = input("Entrez le matricule de l'étudiant à rechercher : ").strip()
+            etudiant = trouver_etudiant(etudiants, matricule)
+            if etudiant:
+                print(f"Étudiant trouvé : {etudiant['Prénom']} {etudiant['Nom']}")
+            else:
+                print("Aucun étudiant trouvé avec ce matricule.")
+
+        elif choix == "7":
             sauvegarder_etudiants(etudiants)
             print("À bientôt !")
             break
 
         else:
-            print("Option invalide. Veuillez choisir entre 1 et 6.")
+            print("Option invalide. Veuillez choisir entre 1 et 7.")
 
 
 if __name__ == "__main__":
