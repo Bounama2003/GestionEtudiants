@@ -1,0 +1,18 @@
+[
+    {
+        "Matricule": "L21",
+        "Nom": "Sarr",
+        "Prénom": "Salif",
+        "Âge": 21,
+        "Classe": "L3",
+        "Moyenne": 12.0
+    },
+    {
+        "Matricule": "L22",
+        "Nom": "Sene",
+        "Prénom": "Mor",
+        "Âge": 23,
+        "Classe": "L1",
+        "Moyenne": 13.0
+    }
+]
